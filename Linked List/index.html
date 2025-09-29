@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Linked List Visualizer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <h1>Linked List</h1>
+
+      <div class="controls">
+        <input type="text" id="valueInput" placeholder="Enter value" />
+        <button onclick="insertAtEnd()">Insert End</button>
+        <button onclick="insertAtStart()">Insert Start</button>
+        <button onclick="deleteValue()">Delete Value</button>
+        <button onclick="searchValue()">Search</button>
+        <button onclick="clearList()">Clear</button>
+      </div>
+
+      <div id="listContainer" class="list-container"></div>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>

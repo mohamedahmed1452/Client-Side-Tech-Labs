@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Registration Page</title>
+</head>
+<body bgcolor="#f9f9f9">
+
+  <h2 align="center">Registration Form</h2>
+
+  <form action="Thankyou.html" method="post" >
+
+    <label>First Name: *</label><br>
+    <input type="text" name="firstname" required><br><br>
+
+    <label>Last Name: *</label><br>
+    <input type="text" name="lastname" required><br><br>
+
+    <label>Email: *</label><br>
+    <input type="email" name="email" required><br><br>
+
+    <label>Password: *</label><br>
+    <input type="password" name="password" required><br><br>
+
+    <label>Repeat Password: *</label><br>
+    <input type="password" name="repeat_password" required><br><br>
+
+    <label>Birth Date:</label><br>
+    <input type="date" name="birthdate"><br><br>
+
+    <label>User Picture:</label><br>
+    <input type="file" name="userpicture"><br><br>
+
+    <label>Gender</label><br>
+    <input type="radio" name="gender" value="Male"> Male
+    <input type="radio" name="gender" value="Female"> Female
+    <br><br>
+
+    <label>Faculty</label><br>
+    <select name="faculty">
+      <option value="">-- Select Faculty --</option>
+      <option value="Engineering">Engineering</option>
+      <option value="Computer Science">Computer Science</option>
+      <option value="Business">Business</option>
+      <option value="Arts">Arts</option>
+    </select><br><br>
+   
+      <label>Interests</label><br>
+      <input type="checkbox" name="interest" value="Programming"> Programming<br>
+      <input type="checkbox" name="interest" value="Reading"> Reading<br>
+      <input type="checkbox" name="interest" value="Football"> Football<br>
+      <input type="checkbox" name="interest" value="Running"> Running
+      <br><br>
+
+
+    <label>About You:</label><br>
+    <textarea name="about" rows="5" cols="40"></textarea><br><br>
+
+    <input type="checkbox" name="agree" required>
+    I agree to terms and conditions<br><br>
+
+    <input type="submit" value="Submit">
+    <input type="reset" value="Reset">
+
+  </form>
+
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>index</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div>Hello, this is the first div!</div>
+    <div>Another div here.</div>
+    <p id="my-p">Original Text</p>
+    <div class="target-div"></div>
+    <form>
+      <input type="email" name="user-email" value="" />
+    </form>
+
+    <input type="text" placeholder="Enter your name" />
+    <br />
+    <br />
+    <select id="fruit-select">
+      <option value="apple">Apple</option>
+      <option value="banana" selected>Banana</option>
+      <option value="cherry">Cherry</option>
+    </select>
+    <button onclick="console.log(getSelectedValue('fruit-select'))">
+      Get Selected Value
+    </button>
+    <br />
+    <br />
+    <select id="country-select">
+      <option value="US">United States</option>
+      <option value="UK">United Kingdom</option>
+      <option value="EG">Egypt</option>
+      <option value="FR">France</option>
+    </select>
+
+    <button onclick="console.log(getSelectedValue('country-select'))">Get Selected Value</button>
+    <button onclick="logAllOptions('country-select')">Log All Options</button>
+    <button onclick="selectOptionByValue('country-select', 'EG')">Select Egypt</button>
+    <button onclick="selectByText('country-select', 'Egypt')">Select Egypt by Text</button>
+    </button>
+    <br />
+    <br />
+    <div id="div-2">Original content here</div>
+    <br />
+    <br />
+    <form id="my-form">
+  <input type="text" name="username" placeholder="Name" />
+  <input type="email" name="user-email" placeholder="Email" />
+  <select name="country">
+    <option value="US">United States</option>
+    <option value="EG">Egypt</option>
+    <option value="FR">France</option>
+  </select>
+  <button type="submit">Submit</button>
+</form>
+
+<div id="wrapper"></div>
+    <br />
+    <br />
+    <br />
+    <hr />
+    <hr />
+    <div id="slider">
+      <img src="assets/facebook.jpg" class="active" alt="Slide 1" />
+      <img src="assets/logo.jpg" alt="Slide 2" />
+      <img src="assets/twitter.jpg" alt="Slide 3" />
+    </div>
+
+    <div id="controls">
+      <button id="prev">Prev</button>
+      <button id="next">Next</button>
+      <button id="start">Start</button>
+      <button id="stop">Stop</button>
+    </div>
+
+    <br/>
+    <br/>
+    <br/>
+  <form id="info-form">
+    <input type="text" name="name" placeholder="Name" required />
+    <input type="email" name="email" placeholder="Email" required />
+
+    <select name="city" required>
+      <option value="" disabled selected>Select City</option>
+      <option value="Cairo">Cairo</option>
+      <option value="Alexandria">Alexandria</option>
+      <option value="Giza">Giza</option>
+      <option value="Luxor">Luxor</option>
+      <option value="Aswan">Aswan</option>
+      <option value="Hurghada">Hurghada</option>
+    </select>
+
+    <button type="submit">Submit</button>
+  </form>
+
+  <div id="output" class="output-container"></div>
+
+
+    <script src="main.js"></script>
+  </body>
+</html>
